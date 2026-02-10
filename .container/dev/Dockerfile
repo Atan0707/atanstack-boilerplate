@@ -7,7 +7,7 @@ RUN corepack enable
 WORKDIR /app
 
 # Copy package files
-COPY app/package.json app/pnpm-lock.yaml ./
+COPY package.json pnpm-lock.yaml ./
 
 # Install dependencies
 RUN pnpm install
