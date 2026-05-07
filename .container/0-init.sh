@@ -1,5 +1,7 @@
 #! /bin/bash
 
 # Copy env file
-cp ../.env.local.example ../.env.local
+SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+cd "$SCRIPT_DIR" || exit 1
 
+cp $SCRIPT_DIR/../.env.local.example $SCRIPT_DIR/../.env.local
